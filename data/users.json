@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Asha Verma",
+    "username": "asha",
+    "avatar": "/images/asha.svg",
+    "profile": {
+      "email": "asha@example.com",
+      "role": "Backend Developer",
+      "location": "Delhi, India",
+      "bio": "Builds APIs and writes about service design.",
+      "skills": ["Node.js", "Express", "PostgreSQL"],
+      "joinedAt": "2026-01-15"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Rohan Mehta",
+    "username": "rohan",
+    "avatar": "/images/rohan.svg",
+    "profile": {
+      "email": "rohan@example.com",
+      "role": "Frontend Developer",
+      "location": "Mumbai, India",
+      "bio": "Enjoys accessible interfaces and fast pages.",
+      "skills": ["React", "TypeScript", "CSS"],
+      "joinedAt": "2026-03-10"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Sara Khan",
+    "username": "sara",
+    "avatar": "/images/sara.svg",
+    "profile": {
+      "email": "sara@example.com",
+      "role": "DevOps Engineer",
+      "location": "Bengaluru, India",
+      "bio": "Automates deployments and keeps services observable.",
+      "skills": ["Docker", "Kubernetes", "CI/CD"],
+      "joinedAt": "2026-06-22"
+    }
+  }
+]
